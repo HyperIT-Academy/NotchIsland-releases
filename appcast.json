@@ -1,9 +1,9 @@
 {
-  "version": "0.5.35",
-  "build": 44,
+  "version": "0.5.36",
+  "build": 45,
   "minSystemVersion": "14.2",
-  "url": "https://github.com/HyperIT-Academy/NotchIsland-releases/releases/download/v0.5.35/NotchIsland-0.5.35.zip",
-  "sha256": "0984afe56f8289831016b1606c7fb31d4b3704a51c72b6a5d9d490bbdff00b0d",
-  "notes": "Виправлення діагностики острова: застосунок тепер записує у журнал (~/Library/Logs/NotchIsland/overlay-visibility.log), чому і за яким вікном він ховає острів. Це допоможе знайти причину, якщо острів знову зникне. Поведінка острова не змінилась.",
-  "signature": "oYRiFYB1CU044nvQ9nBWuZKKsJgyghW03VBH92pyYo6ACvaKbiFOZm3EG9gjRU0dsvl01UkIs0XtKQWHHsCbCA=="
+  "url": "https://github.com/HyperIT-Academy/NotchIsland-releases/releases/download/v0.5.36/NotchIsland-0.5.36.zip",
+  "sha256": "26402f8378f155b4ae7dea2a2441048a60cddabdef0ab30d7581e58c76b3a043",
+  "notes": "Новий менеджер буфера обміну в острові: плитка «Буфер обміну» або ⇧⌘C відкривають історію скопійованого з вкладками «Буфер обміну» і «Закріплені», пошуком і попереднім переглядом. ↵ вставляє запис, ⇧↵ — без форматування, ⌘P закріплює, ⌘R дає назву. Паролі з менеджерів паролів не записуються, історія зберігається лише на цьому Mac. Налаштування: Функції → «Буфер обміну».",
+  "signature": "Lpy4DvMcYdAN38Jgim075S9DFEEMn2bS1772jiW4sjtm+E+Ct+2kxmEqXWqnQUnlvcStmhpSfTo3ADMSttn8AA=="
 }
