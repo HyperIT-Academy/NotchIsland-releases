@@ -1,9 +1,9 @@
 {
-  "version": "0.5.37",
-  "build": 46,
+  "version": "0.5.38",
+  "build": 47,
   "minSystemVersion": "14.2",
-  "url": "https://github.com/HyperIT-Academy/NotchIsland-releases/releases/download/v0.5.37/NotchIsland-0.5.37.zip",
-  "sha256": "abeb171d4b75fcb23450b232b2305e6cd9f86d7081ecb85f1eaf988de56c92eb",
-  "notes": "Відлік календаря знову праворуч від вирізу в смузі меню. Зовнішній мініплеєр прибрано, щоб він не перекривав вкладки. Плеєр доступний у розгорнутому острівці.",
-  "signature": "pWXAoPmMAHpQwLo1ftPdwI4v8FAToI9NFeJHIiq+Y6ZCLu9s/yFTZpZpXgRB7v6pLTwH9BZtWJ/rew65KVNVBw=="
+  "url": "https://github.com/HyperIT-Academy/NotchIsland-releases/releases/download/v0.5.38/NotchIsland-0.5.38.zip",
+  "sha256": "8065a66619bc5f4bf743866277c7f7c76c110379a12c87db7ba3dad8f9a9b4b4",
+  "notes": "Полиця для тимчасових файлів. Сторінка «Уроки» з повним розкладом і кнопкою «Приєднатися» для Meet та Zoom. Тихі нагадування про початок і кінець зустрічі. Приглушення інших програм під час Meet, вмикається в налаштуваннях. Порядок плиток можна змінювати. Відлік зустрічі тепер ліворуч від вирізу.",
+  "signature": "ZRSJ0AWkCkM+3h+wi4uTdU65mDMTiNJl2SkO5X+7wfn7osxyDKOQvjvhmheT9Xk5gtrsJb9oRPwl9qi/YtgHBQ=="
 }
