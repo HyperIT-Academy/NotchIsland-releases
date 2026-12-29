@@ -1,9 +1,9 @@
 {
-  "version": "0.5.38",
-  "build": 47,
+  "version": "0.5.39",
+  "build": 48,
   "minSystemVersion": "14.2",
-  "url": "https://github.com/HyperIT-Academy/NotchIsland-releases/releases/download/v0.5.38/NotchIsland-0.5.38.zip",
-  "sha256": "8065a66619bc5f4bf743866277c7f7c76c110379a12c87db7ba3dad8f9a9b4b4",
-  "notes": "Полиця для тимчасових файлів. Сторінка «Уроки» з повним розкладом і кнопкою «Приєднатися» для Meet та Zoom. Тихі нагадування про початок і кінець зустрічі. Приглушення інших програм під час Meet, вмикається в налаштуваннях. Порядок плиток можна змінювати. Відлік зустрічі тепер ліворуч від вирізу.",
-  "signature": "ZRSJ0AWkCkM+3h+wi4uTdU65mDMTiNJl2SkO5X+7wfn7osxyDKOQvjvhmheT9Xk5gtrsJb9oRPwl9qi/YtgHBQ=="
+  "url": "https://github.com/HyperIT-Academy/NotchIsland-releases/releases/download/v0.5.39/NotchIsland-0.5.39.zip",
+  "sha256": "492b623c46f41ae26442db5632dbb7fe5243e09b68dc6bc2be7e98c80e1588a5",
+  "notes": "Новий вигляд острова. Плеєр, мікшер і основні дії тепер на одному екрані. Перед уроком острів показує картку з відліком і кнопкою входу. Файли можна кидати на всю панель, і острів більше не блимає, коли над ним тримають файл. На полиці вони виглядають так само, як на робочому столі: мініатюра й назва. Буфер обміну відкривається прямо в острові. Кошик очищується після утримання 1,2 секунди. Поріг картки уроку й кількість дій — у налаштуваннях.",
+  "signature": "BRZwQ+iP70cdA1iovkEPuG7u+BYqxx3tEzojyppcwu8THN0XyZciIx4IR7JGDrZ5AAojo7jvskEZLh1bNL9uBA=="
 }
